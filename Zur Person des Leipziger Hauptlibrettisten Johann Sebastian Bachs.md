@@ -8,7 +8,7 @@ Michael Hochgartz
 D 48153 Münster  
 [michael@hochgartz.de](mailto:michael@hochgartz.de)  
 
-Version: 02.12.2026  
+Version: 09.12.2026  
 DOI: 10.5281/zenodo.15390511  
 Lizenz: CC BY-NC-ND 4.0  
 
@@ -62,14 +62,17 @@ Bildung lässt sich nicht downloaden.
 Homo proponit, Deus disposit  
 (Andreas Stübel, 1698)  
 
+„… die Kommission konnte mit gutem Gewissen ihr Urtheil dahin abgeben, dass die … Gebeine eines älteren Mannes … höchst wahrscheinlich die von Johann Sebastian Bach seien.“  
+(Wilhelm His, 1895; Grundlage für ungezählte Blumensträuße auf Bachs heutiger Grablege.)  
+
 … und es ist sehr wahrscheinlich, dass …“  
 (Georg Friedrich Bernhard Riemann, 1859)  
 
 … es sich bei dem Autor der Texte für Johann Sebastian Bachs Choralkantaten des Jahrgangs 1724/25 und für einige von deren Vor- und Nachläufern, für Teile seiner Johannes-Passion und für eine Anfang 1725 abgebrochene fragmentarisch überlieferte Urfassung der Matthäus-Passion um den Lüneburger Lamberti-, Nikolai- und Johannis-Prediger, den 1714 zum Superintendenten und Inspektor der Lateinschule Johanneum und ihres Kantatenchors ernannten Johann Christoph [Jauch](https://d-nb.info/gnd/117088900) (1669-1725) handelt, den jahrzehntelangen unmittelbaren Zeitgenossen, mutmaßlichen Studienkollegen und späteren theologischen Vorgesetzten, Kanzelredner bei gemeinsam absolvierten Kantatenaufführungen und vielleicht auch Beichtvater von Bachs „Lehrmeister“ Georg Böhm - dem Komponisten der bei Jauchs Beisetzung in St. Johannis am 6. Februar 1725 aufgeführten Trauermusik aus der Feder seines paedagogischen und poetologischen Protégés, des Telemann-Librettisten Michael Christoph Brandenburg. …  
 
-„… Hiervon wäre allerdings ein strenger Beweis zu wünschen, ich habe indess die Aufsuchung desselben nach einigen flüchtigen vergeblichen Versuchen vorläufig bei Seite gelassen, da er für den nächsten Zweck meiner Untersuchung entbehrlich schien“.  (ebd. Riemann war von 1842 bis 1846 Schüler des Lüneburger Johanneums.)  
+„… Hiervon wäre allerdings ein strenger Beweis zu wünschen, ich habe indess die Aufsuchung desselben nach einigen flüchtigen vergeblichen Versuchen vorläufig bei Seite gelassen, da er für den nächsten Zweck meiner Untersuchung entbehrlich schien“.  (ebd.; Riemann war 1842 -1846 Schüler des Lüneburger Johanneums.)  
 
-Jauchs Vater Christian (1638-1718) stammte aus dem thüringischen Sulza (D 99518 Bad Sulza) in der Nähe von Jena, wo sich seine Vorfahren seit 1512 nachweisen lassen, seine 1702 gestorbene Mutter Ingeborg Nicolai (von deren 1723 erwähntem Trauergedicht aus der Feder ihres Sohnes bislang kein konkretes Exemplar gefunden werden konnte) aus dem Holsteinischen Husum.  
+Johann Christoph (nicht Christopher!) Jauchs Vater Christian (1638-1718) stammte aus dem thüringischen Sulza (D 99518 Bad Sulza) in der Nähe von Jena, wo sich seine Vorfahren seit 1512 nachweisen lassen, seine 1702 gestorbene Mutter Ingeborg Nicolai (von deren 1723 erwähntem Trauergedicht aus der Feder ihres Sohnes bislang kein konkretes Exemplar gefunden werden konnte) aus dem Holsteinischen Husum.  
 
 Anlässlich der Übersiedlung seines Vaters nach Lüneburg und dessen Wiederverheiratung am 6.12.1703 verfasste Jauch einen Kantatentext, dessen Komponist durchaus bestimmbar ist und dessen Inhalte als frühester Beleg für die Geschichte dieses Zweiges der Familie betrachtet werden können:  
 
@@ -308,7 +311,7 @@ Wenn er des andern Wolseyn spürte:
 So daß ihr von der ächten Art  
 Ein paar getreuer Freunde war’t.  
 
-Unklar sind die weiteren Beziehungen zwischen den Familien. So heiratete Ludolph Friedrich am 7.6.1746 Sophie Justine (geb. 1717), die Tochter eines Kauf- und Handelsmanns in Lüneburg. Diese hinterließ bei ihrem Tod 1779 ein Testament, das sich im Stadtarchiv erhalten, für die vorliegende Untersuchung aber als unergiebig erwiesen hat. (Vgl. Reuter 1918).  
+Unklar sind die weiteren Beziehungen zwischen den Familien. So heiratete Ludolph Friedrich am 7.6.1746 (in sehr später, vielleicht zweiter  Ehe?) Sophie Justine (geb. 1717), die Tochter eines Kauf- und Handelsmanns in Lüneburg. Diese hinterließ bei ihrem Tod 1779 ein Testament, das sich im Stadtarchiv erhalten, für die vorliegende Untersuchung aber als unergiebig erwiesen hat. (Vgl. Reuter 1918).  
 
 Es scheint, als habe Georg Bertram bereits vor 1719 (freilich in allgemeinerem Zusammenhang) die für die heutige Forschung betrüblichste Konsequenz aus dem plötzlichen, im Folgenden zu schildernden Tod Jauchs vorausgeahnt - nämlich die Unmöglichkeit, dessen Kantatentexte von 1724/25 nach Art eines J.C. Birkmann gesammelt zu publizieren: „… weil man wol weiß / wenn die Herren Autores davon sterben / daß es doch mit Editirung dergleichen operum postumorum die rechte Art nicht hat.“ (Zur Typologie der Publikationsformen vgl. Hobohm in BJ 1997).  
 
@@ -390,7 +393,8 @@ Der im Deutschen Geschlechterbuch (200/1996; 209/1999) sowie (bis zu einer vom V
 
 Der zugehörige zeitgenössische Aktendeckel teilt übrigens nur mit (vgl. Reinhardt 1980):  
 
-„obiit d: [Leerstelle] Jan. 1725“. Womit auf jeden Fall der Monat und das Jahr bestätigt sind.  
+„obiit d: [Leerstelle] Jan. 1725“.  
+Womit auf jeden Fall der Monat und das Jahr bestätigt sind.  
 
 Der vom „Correspondenten“ genannte 19. Januar 1725 ist deshalb weniger wahrscheinlich, weil bis zum Erscheinungsdatum (29./30. Januar 1725) mit 10 Tagen ungewöhnlich viel Zeit für die Kommunikation zwischen Lüneburg und dem statt (Hamburg-)Schiffbek üblicherweise fingierten Erscheinungort „Nieder-Elbe“ vergangen wäre. (Vgl. Zedler 24/367). Eventuell markiert dieser Tag den Beginn der Endphase der Erkrankung, was zu der oben zitierten pulmologischen Prognose („… gar selten über den 3ten Tag …“) passt.  
 
