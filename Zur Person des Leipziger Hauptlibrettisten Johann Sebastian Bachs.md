@@ -33,6 +33,9 @@ aber dennoch höchst-beliebt und erbaulich seyn solten.
 (Aus dem Munde eines hohen Lüneburger Geistlichen;  
 1715 von seinem Schüler Matthias Daniel Behm kolportiert.)  
 
+Homo proponit, Deus disposit  
+(Andreas Stübel, 1698)  
+
 Jetzt bin ich müd vom Rennen und Laufen  
 Jetzt will ich mich im Grabe verschnaufen.  
 Lebt wohl! Dort oben, ihr christlichen Brüder  
@@ -48,7 +51,7 @@ Nur weil sich so wenig beweisen lässt, wird so viel behauptet.
 (Alfred Dürr, 1992)  
 
 Erst die Theorie entscheidet darüber, was man beobachten kann.  
-(Albert Einstein, gegenüber Werner Heisenberg, 1926)  
+(Albert Einstein, 1926; im Dialog mit Werner Heisenberg)  
 
 Learn the facts, then try on stories like clothes.  
 (John Le Carré, 1974)  
@@ -59,18 +62,21 @@ Man muss dem Gericht natürlich eine stimmige und lebensnahe Geschichte präsent
 Bildung lässt sich nicht downloaden.  
 (Günther Jauch, 2009)  
 
-Homo proponit, Deus disposit  
-(Andreas Stübel, 1698)  
+When you have excluded the impossible,  
+whatever remains, however improbable,  
+must be the truth.  
+(Arthur Conan Doyle, 1926 und früher.)  
 
 „… die Kommission konnte mit gutem Gewissen ihr Urtheil dahin abgeben, dass die … Gebeine eines älteren Mannes … höchst wahrscheinlich die von Johann Sebastian Bach seien.“  
-(Wilhelm His, 1895; Grundlage für ungezählte Blumensträuße auf Bachs heutiger Grablege.)  
+(Wilhelm His, 1895; Grundlage für ungezählte Blumen auf Bachs heutiger Grablege.)  
 
 … und es ist sehr wahrscheinlich, dass …“  
 (Georg Friedrich Bernhard Riemann, 1859)  
 
 … es sich bei dem Autor der Texte für Johann Sebastian Bachs Choralkantaten des Jahrgangs 1724/25 und für einige von deren Vor- und Nachläufern, für Teile seiner Johannes-Passion und für eine Anfang 1725 abgebrochene fragmentarisch überlieferte Urfassung der Matthäus-Passion um den Lüneburger Lamberti-, Nikolai- und Johannis-Prediger, den 1714 zum Superintendenten und Inspektor der Lateinschule Johanneum und ihres Kantatenchors ernannten Johann Christoph [Jauch](https://d-nb.info/gnd/117088900) (1669-1725) handelt, den jahrzehntelangen unmittelbaren Zeitgenossen, mutmaßlichen Studienkollegen und späteren theologischen Vorgesetzten, Kanzelredner bei gemeinsam absolvierten Kantatenaufführungen und vielleicht auch Beichtvater von Bachs „Lehrmeister“ Georg Böhm - dem Komponisten der bei Jauchs Beisetzung in St. Johannis am 6. Februar 1725 aufgeführten Trauermusik aus der Feder seines paedagogischen und poetologischen Protégés, des Telemann-Librettisten Michael Christoph Brandenburg. …  
 
-„… Hiervon wäre allerdings ein strenger Beweis zu wünschen, ich habe indess die Aufsuchung desselben nach einigen flüchtigen vergeblichen Versuchen vorläufig bei Seite gelassen, da er für den nächsten Zweck meiner Untersuchung entbehrlich schien“.  (ebd.; Riemann war 1842 -1846 Schüler des Lüneburger Johanneums.)  
+„… Hiervon wäre allerdings ein strenger Beweis zu wünschen, ich habe indess die Aufsuchung desselben nach einigen flüchtigen vergeblichen Versuchen vorläufig bei Seite gelassen, da er für den nächsten Zweck meiner Untersuchung entbehrlich schien“.  
+(ebd.; Riemann war 1842 -1846 Schüler des Lüneburger Johanneums. Seine 1859 publizierte Vermutung wurde am 20.11.2026 mittels KI zunächst maschinenlesbar, aber für Menschen noch nicht verständlich, wahrscheinlich bewiesen.)  
 
 Johann Christoph (nicht Christopher!) Jauchs Vater Christian (1638-1718) stammte aus dem thüringischen Sulza (D 99518 Bad Sulza) in der Nähe von Jena, wo sich seine Vorfahren seit 1512 nachweisen lassen, seine 1702 gestorbene Mutter Ingeborg Nicolai (von deren 1723 erwähntem Trauergedicht aus der Feder ihres Sohnes bislang kein konkretes Exemplar gefunden werden konnte) aus dem Holsteinischen Husum.  
 
