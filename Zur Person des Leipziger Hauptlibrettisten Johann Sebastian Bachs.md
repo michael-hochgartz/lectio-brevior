@@ -8,14 +8,14 @@ Michael Hochgartz
 D 48153 Münster  
 [michael@hochgartz.de](mailto:michael@hochgartz.de)  
 
-Version: 09.12.2026  
+Version: 12.12.2026  
 DOI: 10.5281/zenodo.15390511  
 Lizenz: CC BY-NC-ND 4.0  
 
 Quelltext, Versionsgeschichte und provisorisches Literaturverzeichnis:  
 <https://github.com/michael-hochgartz/lectio-brevior>  
 
-Multimediale Aufbereitung: (KI-generierter [Podcast](https://picander.de/eine-ki-spricht-mit-sich-und-fuer-sich-selbst/))  
+Multimediale Aufbereitung: Drei mit Ki-Unterstützung erzeugte [Podcasts](https://picander.de/eine-ki-spricht-mit-sich-und-fuer-sich-selbst/)  
 
 
 
@@ -30,7 +30,7 @@ Wenn ich Zeit übrig hätte,
 so wolte selbst Romanen, Opern und Comoedien schreiben,  
 welche zwar von der heutigen Schreib-Art unterschieden,  
 aber dennoch höchst-beliebt und erbaulich seyn solten.  
-(Aus dem Munde eines hohen Lüneburger Geistlichen;  
+(Aus dem Munde eines führenden Lüneburger Geistlichen;  
 1715 von seinem Schüler Matthias Daniel Behm kolportiert.)  
 
 Homo proponit, Deus disposit  
@@ -44,19 +44,22 @@ Ja, das versteht sich, dort sehn wir uns wieder.
 
 Ich schwemme manche Nacht,  
 Mein hartes Lager durch mit Tränen …  
-… der meine sieche Brust abnaget  
+… Der meine sieche Brust abnaget  
 (Franz Joachim Burmeister, Lüneburg, 1662)  
 
 Nur weil sich so wenig beweisen lässt, wird so viel behauptet.  
 (Alfred Dürr, 1992)  
 
-Erst die Theorie entscheidet darüber, was man beobachten kann.  
+Erst die Theorie entscheidet darüber,  
+was man beobachten kann.  
 (Albert Einstein, 1926; im Dialog mit Werner Heisenberg)  
 
 Learn the facts, then try on stories like clothes.  
 (John Le Carré, 1974)  
 
-Man muss dem Gericht natürlich eine stimmige und lebensnahe Geschichte präsentieren, und man kann da auch Schreibfreude entwickeln.  
+Man muss dem Gericht natürlich eine stimmige  
+und lebensnahe Geschichte präsentieren, und man kann da  
+auch Schreibfreude entwickeln.  
 (Hans-Gerd Jauch, 2012)  
 
 Bildung lässt sich nicht downloaden.  
@@ -66,6 +69,9 @@ When you have excluded the impossible,
 whatever remains, however improbable,  
 must be the truth.  
 (Arthur Conan Doyle, 1926 und früher.)  
+
+Entia non sunt multiplicanda praeter necessitatem  
+(Wilhelm von Ockham, Novacula Occami)  
 
 „… die Kommission konnte mit gutem Gewissen ihr Urtheil dahin abgeben, dass die … Gebeine eines älteren Mannes … höchst wahrscheinlich die von Johann Sebastian Bach seien.“  
 (Wilhelm His, 1895; Grundlage für ungezählte Blumen auf Bachs heutiger Grablege.)  
