@@ -8,7 +8,7 @@ Michael Hochgartz
 D 48153 Münster  
 [michael@hochgartz.de](mailto:michael@hochgartz.de)  
 
-Version: 12.12.2026  
+Version: 19.12.2026  
 DOI: 10.5281/zenodo.15390511  
 Lizenz: CC BY-NC-ND 4.0  
 
@@ -68,13 +68,15 @@ Bildung lässt sich nicht downloaden.
 When you have excluded the impossible,  
 whatever remains, however improbable,  
 must be the truth.  
-(Arthur Conan Doyle, 1926 und früher.)  
+(Arthur Conan Doyle, 1926 und früher)  
 
 Entia non sunt multiplicanda praeter necessitatem  
 (Wilhelm von Ockham, Novacula Occami)  
 
-„… die Kommission konnte mit gutem Gewissen ihr Urtheil dahin abgeben, dass die … Gebeine eines älteren Mannes … höchst wahrscheinlich die von Johann Sebastian Bach seien.“  
-(Wilhelm His, 1895; Grundlage für ungezählte Blumen auf Bachs heutiger Grablege.)  
+„… die Kommission konnte mit gutem Gewissen ihr Urtheil dahin abgeben, dass  
+die … Gebeine eines älteren Mannes …  
+höchst wahrscheinlich die von Johann Sebastian Bach seien.“  
+(Wilhelm His, 1895; Grundlage für ungezählte Blumen auf Bachs heutiger Grablege)  
 
 … und es ist sehr wahrscheinlich, dass …“  
 (Georg Friedrich Bernhard Riemann, 1859)  
