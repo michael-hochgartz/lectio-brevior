@@ -8,7 +8,7 @@ Michael Hochgartz
 D 48153 Münster  
 [michael@hochgartz.de](mailto:michael@hochgartz.de)  
 
-Version: 19.12.2026  
+Version: 20.12.2026  
 DOI: 10.5281/zenodo.15390511  
 Lizenz: CC BY-NC-ND 4.0  
 
@@ -75,7 +75,7 @@ Entia non sunt multiplicanda praeter necessitatem
 
 „… die Kommission konnte mit gutem Gewissen ihr Urtheil dahin abgeben, dass  
 die … Gebeine eines älteren Mannes …  
-höchst wahrscheinlich die von Johann Sebastian Bach seien.“  
+höchst wahrscheinlich die von Johann Sebastian Bach seien.  
 (Wilhelm His, 1895; Grundlage für ungezählte Blumen auf Bachs heutiger Grablege)  
 
 … und es ist sehr wahrscheinlich, dass …“  
@@ -155,7 +155,7 @@ Fecht, dessen mehr als 10 Bände umfassender Manuskriptnachlass in Rostock, Hamb
 Die von deren Initiativen ausgelösten „Leipziger Unruhen“ hatten eine Fernwirkung auch in Lüneburg hervorgerufen durch die Person des Superintendenten Johann Wilhelm Petersen, der schließlich 1692 unter minutiös sowohl von ihm selbt als auch durch die handelnden Institutionen dokumentieren Umständen aus dem Amt entfernt wurde. Mit diesem, durch einen kirchenmusikalischen Eklat begleiteten Fanal, war jeglichen unorthodoxen Ansichten in Lüneburg bis weit in das 18. Jahrhundert hinein (vielleicht bis heute?) ein Riegel vorgeschoben worden. Allenfalls bis zum Aufkommen jener rationalistisch angehauchten Theologie, die sich wie anderswo auch im Zuge der Spätaufklärung als communis opinio etablieren sollte.  
 
 
-Jauchs früheste Begegnung mit dem Themenbereich einer natürlich denkenden, von rationalen Erkenntnisweisen inspirierten Theologie (vgl. Zedler 23/987) ist belegt durch seine Rolle als einer von 14 Disputierenden bei einem im August 1692 (also noch während seiner Jenaer Zeit?) stattgefundenem „Discursus academicus ... ex Theologia Naturali“ des Rostocker Nikolai-Pfarrers, Professors für Griechisch, Universitätsrektors und nachmaligem Lüneburger Superintendenten Gottfried Weiß (direkter Nachfolger Petersens), dessen wissenschaftstheoretische Tendenz noch näher zu analysieren wäre. Weißens Wahlspruch weist jedenfalls in eine eindeutige Richtung: „Ich hasse die Fladder-Geister und meine Seele ist ihnen gram.“ (Vgl. Luthers Glosse zu Ps. 119 sowie das Incipit von BWV 181 und Lehms 1711, 3. Advent.)  
+Jauchs früheste Begegnung mit dem Themenbereich einer natürlich denkenden, von rationalen Erkenntnisweisen inspirierten Theologie (vgl. Zedler 23/987) ist belegt durch seine (geplante) Rolle als einer von 14 Disputierenden bei einer im August 1692 (also noch während seiner Jenaer Zeit) unter dem Titel  „Discursus academicus ... ex Theologia Naturali“ angekündigten Disputationsreihe des Rostocker Nikolai-Pfarrers, Professors für Griechisch, Universitätsrektors und nachmaligen Lüneburger Superintendenten Gottfried Weiß (direkter Nachfolger Petersens), dessen wissenschaftstheoretische Tendenz noch näher zu analysieren wäre. Weißens Wahlspruch weist jedenfalls in eine eindeutige Richtung: „Ich hasse die Fladder-Geister und meine Seele ist ihnen gram.“ (Vgl. Luthers Glosse zu Ps. 119 sowie das Incipit von BWV 181 und Lehms 1711, 3. Advent.)  
 
 Der gedruckte Text [(VD17 12:150552A](https://www.deutsche-digitale-bibliothek.de/item/OAVBRJD7RG57DLE5TYCLBEADXWOCEVFX)) einer Disputation unter Leitung seiner Mentoren Johann Gottlieb Möller und Johannes Fecht, bei der Jauch am 7. März 1694 als „Respondent“ auftrat, lässt sich nicht sicher als schriftliche Vorleistung für einen Magistertitel kategorisieren. Gewiss keine „Dissertation“ im heutigen Sinn. Gleichwohl ist auch hier das Sujet von Interesse: Die Diskussion der Verhältnisbestimmung zwischen Offenbarung und Vernunft auf der Grundlage einer zunehmend kritisch zu befragenden Bibel.  
 
