@@ -8,7 +8,7 @@ Michael Hochgartz
 D 48153 Münster  
 [michael@hochgartz.de](mailto:michael@hochgartz.de)  
 
-Version: 20.12.2026  
+Version: 21.12.2026  
 DOI: 10.5281/zenodo.15390511  
 Lizenz: CC BY-NC-ND 4.0  
 
@@ -155,7 +155,7 @@ Fecht, dessen mehr als 10 Bände umfassender Manuskriptnachlass in Rostock, Hamb
 Die von deren Initiativen ausgelösten „Leipziger Unruhen“ hatten eine Fernwirkung auch in Lüneburg hervorgerufen durch die Person des Superintendenten Johann Wilhelm Petersen, der schließlich 1692 unter minutiös sowohl von ihm selbt als auch durch die handelnden Institutionen dokumentieren Umständen aus dem Amt entfernt wurde. Mit diesem, durch einen kirchenmusikalischen Eklat begleiteten Fanal, war jeglichen unorthodoxen Ansichten in Lüneburg bis weit in das 18. Jahrhundert hinein (vielleicht bis heute?) ein Riegel vorgeschoben worden. Allenfalls bis zum Aufkommen jener rationalistisch angehauchten Theologie, die sich wie anderswo auch im Zuge der Spätaufklärung als communis opinio etablieren sollte.  
 
 
-Jauchs früheste Begegnung mit dem Themenbereich einer natürlich denkenden, von rationalen Erkenntnisweisen inspirierten Theologie (vgl. Zedler 23/987) ist belegt durch seine (geplante) Rolle als einer von 14 Disputierenden bei einer im August 1692 (also noch während seiner Jenaer Zeit) unter dem Titel  „Discursus academicus ... ex Theologia Naturali“ angekündigten Disputationsreihe des Rostocker Nikolai-Pfarrers, Professors für Griechisch, Universitätsrektors und nachmaligen Lüneburger Superintendenten Gottfried Weiß (direkter Nachfolger Petersens), dessen wissenschaftstheoretische Tendenz noch näher zu analysieren wäre. Weißens Wahlspruch weist jedenfalls in eine eindeutige Richtung: „Ich hasse die Fladder-Geister und meine Seele ist ihnen gram.“ (Vgl. Luthers Glosse zu Ps. 119 sowie das Incipit von BWV 181 und Lehms 1711, 3. Advent.)  
+Jauchs früheste Begegnung mit dem Themenbereich einer natürlich denkenden, von rationalen Erkenntnisweisen inspirierten Theologie (vgl. Zedler 23/987) ist belegt durch seine (geplante) Rolle als einer von 14 Disputierenden bei einer im August 1692 (also noch während seiner Jenaer Zeit) unter dem Titel  „Discursus academicus ... ex Theologia Naturali“ angekündigten Disputationsreihe des Rostocker Nikolai-Pfarrers, Professors für Griechisch, Universitätsrektors und nachmaligen Lüneburger Superintendenten Gottfried Weiß (direkter Nachfolger Petersens), dessen wissenschaftstheoretische Tendenz noch näher zu analysieren wäre. Weißens Wahlspruch weist jedenfalls in eine eindeutige Richtung: „Ich hasse die Fladder-Geister und meine Seele ist ihnen gram.“ (Vgl. Luthers Glosse zu Ps. 119 sowie das Incipit von BWV 181 und Lehms 1711, 3. Advent.) Jauchs Wechsel nach Rostock war also schon 1692 eine abgemachte Sache.  
 
 Der gedruckte Text [(VD17 12:150552A](https://www.deutsche-digitale-bibliothek.de/item/OAVBRJD7RG57DLE5TYCLBEADXWOCEVFX)) einer Disputation unter Leitung seiner Mentoren Johann Gottlieb Möller und Johannes Fecht, bei der Jauch am 7. März 1694 als „Respondent“ auftrat, lässt sich nicht sicher als schriftliche Vorleistung für einen Magistertitel kategorisieren. Gewiss keine „Dissertation“ im heutigen Sinn. Gleichwohl ist auch hier das Sujet von Interesse: Die Diskussion der Verhältnisbestimmung zwischen Offenbarung und Vernunft auf der Grundlage einer zunehmend kritisch zu befragenden Bibel.  
 
@@ -1052,6 +1052,11 @@ Während der Erstdruck der überwiegend in Lüneburg, aber auch in weiteren nord
 
 Die letzten fünf Zeilen des zweiten Satzes der Choralkantate BWV 2 (18.6.1724) finden beispielsweise eine Entsprechung in der „Lüneburger“ Edition der siebenten Passionspredigt Müllers. Sie ist deutlich detailgenauer als jene Variante in der inhaltlich stark verkürzten, als „Evangelisches Praeservativ“ sehr selten aufgelegten Mummius-Ausgabe von 1681 aus Bachs 1750 nachgelassener Bibliothek, die bislang als einziges Indiz für die Zugriffsmöglichkeit Bachs bzw. Henricis auf den Müller-Text vermutet wird.  
 
+Zunächst die Biblische Vorlage (Matth. 23/27):  
+
+27. Weh euch, Schriftgelehrte und Pharisäer, ihr Heuchler, die ihr gleich seid wie die übertünchten Gräber, welche auswendig hübsch scheinen, aber inwendig sind sie voller Totengebeine und alles Unflats!  
+28. Also auch ihr: von außen scheint ihr den Menschen fromm, aber in wendig seid ihr voller Heuchelei und Untugend
+
 Ein Rohr hat von aussen ein schönes Ansehen,  
 und ist doch inwendig leer.  
 (Müller, 7. Passionspredigt, nach dem sehr seltenen Exemplar des „Evangelisches Praeservativ“, 1681, wie in Bachs Nachlass. Vorlage: Mitschrift durch Samuel Christian Mummius.)  
@@ -1069,6 +1074,8 @@ die, ob sie zwar von außen schön,
 nur Stank und Moder in sich fassen  
 und lauter Unflat sehen lassen.  
 (BWV 2/2, zum 18.6.1724)  
+
+Während die Mummius-Ausgabe (1681) nicht ausreicht, um die Wortwahl in BWV 2/2 zu erklären, bietet die wörtliche Übereinstimmung „lauter Unflat(h)“ zwischen der Heinisius-Edition und BWV 2/2 ein Argument dafür, dass Bach bzw. sein Textdichter Zugriff auf diese ausführlichere Überlieferung hatte - und nicht allein auf das schmale Exemplar aus dem Nachlass angewiesen war.  
 
 Dieser Befund ermöglicht - neben dem Nachweis einer gekonnten, keineswegs übermäßig gekünstelt oder nach Müllers eigenen Worten: „geblümelt“  wirkenden (z.B. durch das Wechselspiel „inwendig / auswendig; auswendig / inwendig) poetischen Verdichtung von vorgefundenen Sprachmotiven - die Annahme, dass sich Autor und Komponist von Anfang an um eine gemeinsame Inspirationsquelle für Kantaten und Passion bemüht haben. Es bleibt zu prüfen, ob und aufgrund welcher Quelle bei der Wiederaufnahme der Arbeiten an der Passion zwischen 1727 und 1729 Müllers Predigtreihe wiederum hinzugezogen wurde.
 
@@ -1120,7 +1127,7 @@ Aus dem Chrysostomus mit Krafft zu reden scheinet.
 
 (Zum Stichwort „Felsenherz“ vgl. Schwieger 1659, Keiser/Hunold 1704/06, Brockes 1715 und BWV 181).  
 
-Jauch immatrikulierte sich ohne erneute Deposition am selben Tag (26.4.1689) an der Universität Jena wie Johann Anastasius Freylinghausen, der später ungleich breitenwirksamere, pietistisch orientierte Gegenspieler der orthodoxen Liederfreunde, der von seinem erwünschten Tischherrn Goetze trotz Vorlage eines Empfehlungsschreibens (zugunsten wessen?) nach eigenen Worten noch am selben Tag abgewiesen wurde.  
+Jauch immatrikulierte sich ohne erneute Deposition am selben Tag (26.4.1689) an der Universität Jena wie Johann Anastasius Freylinghausen, der später ungleich breitenwirksamere, pietistisch orientierte Gegenspieler der orthodoxen Liederfreunde, der von seinem erwünschten Tischherrn Goetze trotz Vorlage eines Empfehlungsschreibens nach eigenen Worten noch am selben Tag abgewiesen wurde - zugunsten wessen?  
 
 
 In dem am 1. Juli 1722 datierten Vorwort einer „Melodiae Sacratissimae“ betitelten Publikation des in Celle amtierenden Garnisonpredigers Christian David Danielis, deren Haupttext unter der Invocatio [I]n [N]omine [J]esu [A]men steht (vgl. BWV 16), offenbart Jauch nicht nur seine profunde, mit regionalspezifischen, vorwiegend norddeutschen, teils singulären Beispielen belegte Kenntnis der Geschichte der musikalischen Psalmbereimungen, zu denen Danielis eine bemerkenswerte Variante beitrug.  
